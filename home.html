@@ -16,7 +16,7 @@
 <body>
 <header class="site"><div class="wrap">
 <a class="brand" href="#top">Nate Puangpanbut</a>
-<nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<nav><a href="#work">Projects</a><a href="ladder.html">Ladder logic</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main class="wrap" id="top">
@@ -25,7 +25,7 @@
 <div class="eyebrow">Control, Automation &amp; Instrument Engineer</div>
 <h1>Control and automation systems that run safely, reliably and efficiently.</h1>
 <p class="lead">I'm a control, automation and instrument engineer with about 10 years of hands-on plant experience. I design control and interlock logic, work across PLC and DCS platforms, tune difficult loops, and keep field instruments and systems reliable. I also bring strong C++, Python and data skills to automation work.</p>
-<div class="btns"><a class="btn primary" href="#work">See projects</a><a class="btn" href="files/resume.pdf?v=6" target="_blank">Download résumé</a></div>
+<div class="btns"><a class="btn primary" href="#work">See projects</a><a class="btn" href="files/resume.pdf?v=8" target="_blank">Download résumé</a></div>
 <div class="socials">
 <a href="https://www.linkedin.com/in/suraporn/" target="_blank" rel="noopener">LinkedIn ↗</a>
 <a href="https://suraporn.github.io/ds/" target="_blank" rel="noopener">Data science portfolio ↗</a>
@@ -81,8 +81,27 @@
 
 <section id="work">
 <h2>Selected projects</h2>
-<p class="sub">21 projects from my plant work, grouped by area. Dollar figures are estimates from the projects, converted from Thai baht.</p>
+<p class="sub">21 projects from my plant work, grouped by area, plus four personal PLC ladder logic projects. Dollar figures are estimates from the projects, converted from Thai baht.</p>
 <div class="groups">
+<h3 class="group">PLC ladder logic · personal projects</h3>
+<div class="cases">
+<div class="card case"><div class="tag">Machine tending · Step sequence</div>
+<h3>Robot machine-tending cell sequence</h3>
+<p>A robot loads a CNC machine. Step sequence with robot, door and CNC handshakes, a watchdog per step, cycle stop at end of part, and a safety-relay fault with safe reset.</p>
+<div class="result"><a href="ladder.html#p1">Ladder diagram and test cases →</a></div></div>
+<div class="card case"><div class="tag">Pumps · Analog · Alarms</div>
+<h3>Duplex pump station</h3>
+<p>4–20 mA level scaling with transmitter-fault detection, start/stop hysteresis, lag assist, lead chosen by run-hours, standby takeover and a high-high alarm with deadband.</p>
+<div class="result"><a href="ladder.html#p2">Ladder diagram and test cases →</a></div></div>
+<div class="card case"><div class="tag">Conveyor · Part tracking</div>
+<h3>Conveyor reject tracking</h3>
+<p>A bit-shift register carries each part's camera result 5 pitches to the reject gate, with a timed solenoid pulse and a chute sensor that confirms every reject.</p>
+<div class="result"><a href="ladder.html#p3">Ladder diagram and test cases →</a></div></div>
+<div class="card case"><div class="tag">Motors · Reusable block</div>
+<h3>Motor control block</h3>
+<p>Hand/Off/Auto, permissives vs interlocks, feedback mismatch, anti-restart delay, starts-per-hour limit and run-hours, written to be reused for every motor.</p>
+<div class="result"><a href="ladder.html#p4">Ladder diagram and test cases →</a></div></div>
+</div>
 <h3 class="group">Advanced control &amp; loop performance</h3>
 <div class="cases">
 <div class="card case"><div class="tag">Advanced control</div>
@@ -227,7 +246,8 @@
 <p class="sub">Platforms, equipment and standards I've worked with in operating plants.</p>
 <div class="skills">
 <div class="card"><h3>Control &amp; automation design</h3><div class="chips"><span>Control &amp; interlock design</span><span>Control system drawings</span><span>Advanced Process Control</span><span>PID tuning</span><span>Loop performance monitoring</span></div></div>
-<div class="card"><h3>Platforms &amp; programming</h3><div class="chips"><span>DCS (Yokogawa)</span><span>PLC</span><span>Siemens S7 / STEP 7</span><span>Exapilot</span><span>AutoCAD</span><span>C++</span><span>C</span><span>Python</span><span>MATLAB</span><span>SQL</span></div></div>
+<div class="card"><h3>PLC &amp; DCS platforms</h3><div class="chips"><span>Rockwell / Allen-Bradley</span><span>Siemens S7 / STEP 7</span><span>Omron</span><span>ABB</span><span>Yokogawa DCS</span></div></div>
+<div class="card"><h3>Platforms &amp; programming</h3><div class="chips"><span>Exapilot</span><span>AutoCAD</span><span>C++</span><span>C</span><span>Python</span><span>MATLAB</span><span>SQL</span></div></div>
 <div class="card"><h3>HVAC, energy &amp; utilities</h3><div class="chips"><span>Trane 4-pipe HVAC</span><span>Boiler &amp; steam optimization</span><span>VSD pump control</span><span>Energy savings</span></div></div>
 <div class="card"><h3>Sensors, valves &amp; equipment</h3><div class="chips"><span>Flow</span><span>Pressure</span><span>Temperature</span><span>Level</span><span>Control &amp; on-off valves</span><span>Actuators</span><span>VSD</span><span>Gas detectors</span><span>Process analyzers</span></div></div>
 <div class="card"><h3>Standards &amp; methods</h3><div class="chips"><span>IEC 61508 / 61511 (SIL)</span><span>Foundation Fieldbus</span><span>Valve diagnostics</span><span>Reliability-Centered Maintenance</span></div></div>

@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1523.0" width="1000" height="1523.0">
+<rect width="1000" height="1523.0" fill="white"/>
+<line x1="30" y1="18" x2="30" y2="1511.0" stroke="#1f5f8b" stroke-width="3"/>
+<line x1="970" y1="18" x2="970" y2="1511.0" stroke="#1f5f8b" stroke-width="3"/>
+<text x="6" y="78" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >0</text>
+<text x="34" y="40" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Conveyor with seal-in</text>
+<line x1="30" y1="74" x2="38" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="38" y1="74" x2="77.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="74" x2="134" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="61" x2="77.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="61" x2="95.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Start_PB</text>
+<text x="86.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >start</text>
+<line x1="38" y1="136" x2="77.0" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="136" x2="134" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="123" x2="77.0" y2="149" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="123" x2="95.0" y2="149" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="117" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Conv_Run</text>
+<text x="86.0" y="163" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >seal-in</text>
+<line x1="38" y1="74" x2="38" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="134" y1="74" x2="134" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="134" y1="74" x2="142" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="142" y1="74" x2="181.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="199.0" y1="74" x2="238" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="181.0" y1="61" x2="181.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="199.0" y1="61" x2="199.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<text x="190.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Stop_PB</text>
+<text x="190.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >stop (NC)</text>
+<line x1="238" y1="74" x2="277.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="295.0" y1="74" x2="334" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="277.0" y1="61" x2="277.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="295.0" y1="61" x2="295.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<text x="286.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Safety_OK</text>
+<text x="286.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >safety OK</text>
+<line x1="334" y1="74" x2="373.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="391.0" y1="74" x2="430" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="373.0" y1="61" x2="373.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="391.0" y1="61" x2="391.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="369.0" y1="87" x2="395.0" y2="61" stroke="#1b2733" stroke-width="1.6"/>
+<text x="382.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fault</text>
+<text x="382.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >no reject fault</text>
+<line x1="430" y1="74" x2="874" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="74" x2="909.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="74" x2="970" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,61 A16,16 0 0,0 915.0,87" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,61 A16,16 0 0,1 929.0,87" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Conv_Run</text>
+<text x="922.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="232" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >1</text>
+<text x="34" y="194" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Remember a bad part until the next index pulse</text>
+<line x1="30" y1="228" x2="69.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="228" x2="126" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="215" x2="69.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="215" x2="87.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Inspect_Done</text>
+<text x="78.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >camera result ready</text>
+<line x1="126" y1="228" x2="165.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="228" x2="222" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="215" x2="165.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="215" x2="183.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Vision_Fail</text>
+<text x="174.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >part is bad</text>
+<line x1="222" y1="228" x2="874" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="228" x2="909.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="228" x2="970" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,215 A16,16 0 0,0 915.0,241" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,215 A16,16 0 0,1 929.0,241" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="232" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >L</text>
+<text x="922.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Bad_Part</text>
+<text x="922.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTL</text>
+<text x="6" y="324" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >2</text>
+<text x="34" y="286" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >One pulse per part pitch (index proximity switch on the conveyor)</text>
+<line x1="30" y1="320" x2="69.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="320" x2="126" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="307" x2="69.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="307" x2="87.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Conv_Run</text>
+<text x="78.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >running</text>
+<line x1="126" y1="320" x2="165.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="320" x2="222" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="307" x2="165.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="307" x2="183.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Index_Prox</text>
+<text x="174.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >one pitch moved</text>
+<line x1="222" y1="320" x2="230" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="374" y1="320" x2="382" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="230" y="306" width="144" height="36" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="236" y="321" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >ONS</text>
+<text x="236" y="336" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Storage Bit: Index_ONS</text>
+<line x1="382" y1="320" x2="874" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="320" x2="909.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="320" x2="970" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,307 A16,16 0 0,0 915.0,333" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,307 A16,16 0 0,1 929.0,333" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Shift_Pulse</text>
+<text x="922.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="431.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >3</text>
+<text x="34" y="393.5" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Shift the tracking register one position; bit 0 = part at the camera</text>
+<line x1="30" y1="427.5" x2="69.0" y2="427.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="427.5" x2="126" y2="427.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="414.5" x2="69.0" y2="440.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="414.5" x2="87.0" y2="440.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="408.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Shift_Pulse</text>
+<text x="78.0" y="454.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >index</text>
+<line x1="126" y1="427.5" x2="822" y2="427.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="822" y1="427.5" x2="830" y2="427.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="427.5" x2="970" y2="427.5" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="830" y="413.5" width="132" height="78" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="836" y="428.5" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >BSL</text>
+<text x="836" y="443.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Array: Track[0]</text>
+<text x="836" y="457.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Control: Track_Ctl</text>
+<text x="836" y="471.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Source Bit: Bad_Part</text>
+<text x="836" y="485.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Length: 16</text>
+<text x="6" y="585.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >4</text>
+<text x="34" y="547.5" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Clear the inspection bit for the next part</text>
+<line x1="30" y1="581.5" x2="69.0" y2="581.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="581.5" x2="126" y2="581.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="568.5" x2="69.0" y2="594.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="568.5" x2="87.0" y2="594.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="562.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Shift_Pulse</text>
+<text x="78.0" y="608.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >index</text>
+<line x1="126" y1="581.5" x2="874" y2="581.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="581.5" x2="909.0" y2="581.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="581.5" x2="970" y2="581.5" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,568.5 A16,16 0 0,0 915.0,594.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,568.5 A16,16 0 0,1 929.0,594.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="585.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >U</text>
+<text x="922.0" y="562.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Bad_Part</text>
+<text x="922.0" y="608.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTU</text>
+<text x="6" y="677.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >5</text>
+<text x="34" y="639.5" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >The gate is 5 pitches after the camera: fire when a bad part arrives there</text>
+<line x1="30" y1="673.5" x2="69.0" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="673.5" x2="126" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="660.5" x2="69.0" y2="686.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="660.5" x2="87.0" y2="686.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="654.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Shift_Pulse</text>
+<text x="78.0" y="700.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >index</text>
+<line x1="126" y1="673.5" x2="165.0" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="673.5" x2="222" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="660.5" x2="165.0" y2="686.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="660.5" x2="183.0" y2="686.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="654.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Track[0].5</text>
+<text x="174.0" y="700.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >bad part at gate</text>
+<line x1="222" y1="673.5" x2="816" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="673.5" x2="909.0" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="673.5" x2="970" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,660.5 A16,16 0 0,0 915.0,686.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,660.5 A16,16 0 0,1 929.0,686.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="677.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >L</text>
+<text x="922.0" y="654.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fire</text>
+<text x="922.0" y="700.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTL</text>
+<line x1="816" y1="673.5" x2="874" y2="673.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="816" y1="735.5" x2="824" y2="735.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="735.5" x2="970" y2="735.5" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="824" y="721.5" width="138" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="830" y="736.5" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >CTU</text>
+<text x="830" y="751.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Counter: Reject_Count</text>
+<text x="830" y="765.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 999999</text>
+<text x="830" y="779.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<line x1="816" y1="673.5" x2="816" y2="735.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="6" y="878.0" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >6</text>
+<text x="34" y="840.0" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Solenoid pulse length 300 ms</text>
+<line x1="30" y1="874.0" x2="69.0" y2="874.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="874.0" x2="126" y2="874.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="861.0" x2="69.0" y2="887.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="861.0" x2="87.0" y2="887.0" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="855.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fire</text>
+<text x="78.0" y="901.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >reject active</text>
+<line x1="126" y1="874.0" x2="850" y2="874.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="850" y1="874.0" x2="858" y2="874.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="874.0" x2="970" y2="874.0" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="858" y="860.0" width="104" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="864" y="875.0" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >TON</text>
+<text x="864" y="890.0" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Timer: Sol_Tmr</text>
+<text x="864" y="904.0" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 300 ms</text>
+<text x="864" y="918.0" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<text x="6" y="1002.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >7</text>
+<line x1="30" y1="998.5" x2="69.0" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="998.5" x2="126" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="985.5" x2="69.0" y2="1011.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="985.5" x2="87.0" y2="1011.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="979.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fire</text>
+<text x="78.0" y="1025.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >reject active</text>
+<line x1="126" y1="998.5" x2="165.0" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="998.5" x2="222" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="985.5" x2="165.0" y2="1011.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="985.5" x2="183.0" y2="1011.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="161.0" y1="1011.5" x2="187.0" y2="985.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="979.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Sol_Tmr.DN</text>
+<text x="174.0" y="1025.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >within 300 ms</text>
+<line x1="222" y1="998.5" x2="874" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="998.5" x2="909.0" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="998.5" x2="970" y2="998.5" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,985.5 A16,16 0 0,0 915.0,1011.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,985.5 A16,16 0 0,1 929.0,1011.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="979.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Sol</text>
+<text x="922.0" y="1025.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="1094.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >8</text>
+<text x="34" y="1056.5" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Confirm the part really went into the reject chute</text>
+<line x1="30" y1="1090.5" x2="69.0" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1090.5" x2="126" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1077.5" x2="69.0" y2="1103.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1077.5" x2="87.0" y2="1103.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1071.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fire</text>
+<text x="78.0" y="1117.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >reject active</text>
+<line x1="126" y1="1090.5" x2="165.0" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="1090.5" x2="222" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="1077.5" x2="165.0" y2="1103.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="1077.5" x2="183.0" y2="1103.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="161.0" y1="1103.5" x2="187.0" y2="1077.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="1071.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Chute_Sensor</text>
+<text x="174.0" y="1117.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >not seen in chute</text>
+<line x1="222" y1="1090.5" x2="835" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="835" y1="1090.5" x2="843" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="1090.5" x2="970" y2="1090.5" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="843" y="1076.5" width="119" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="849" y="1091.5" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >TON</text>
+<text x="849" y="1106.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Timer: Confirm_Tmr</text>
+<text x="849" y="1120.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 1500 ms</text>
+<text x="849" y="1134.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<text x="6" y="1233.0" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >9</text>
+<text x="34" y="1195.0" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Confirmed: reject done</text>
+<line x1="30" y1="1229.0" x2="69.0" y2="1229.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1229.0" x2="126" y2="1229.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1216.0" x2="69.0" y2="1242.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1216.0" x2="87.0" y2="1242.0" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1210.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Chute_Sensor</text>
+<text x="78.0" y="1256.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >part in chute</text>
+<line x1="126" y1="1229.0" x2="874" y2="1229.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="1229.0" x2="909.0" y2="1229.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="1229.0" x2="970" y2="1229.0" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,1216.0 A16,16 0 0,0 915.0,1242.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,1216.0 A16,16 0 0,1 929.0,1242.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="1233.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >U</text>
+<text x="922.0" y="1210.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fire</text>
+<text x="922.0" y="1256.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTU</text>
+<text x="6" y="1325.0" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >10</text>
+<text x="34" y="1287.0" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Not confirmed in 1.5 s: a bad part may have passed, so stop the line</text>
+<line x1="30" y1="1321.0" x2="69.0" y2="1321.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1321.0" x2="126" y2="1321.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1308.0" x2="69.0" y2="1334.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1308.0" x2="87.0" y2="1334.0" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1302.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Confirm_Tmr.DN</text>
+<text x="78.0" y="1348.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >not confirmed</text>
+<line x1="126" y1="1321.0" x2="874" y2="1321.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="1321.0" x2="909.0" y2="1321.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="1321.0" x2="970" y2="1321.0" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,1308.0 A16,16 0 0,0 915.0,1334.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,1308.0 A16,16 0 0,1 929.0,1334.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="1325.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >L</text>
+<text x="922.0" y="1302.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fault</text>
+<text x="922.0" y="1348.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTL</text>
+<text x="6" y="1417.0" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >11</text>
+<text x="34" y="1379.0" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Reset after the operator checks the line</text>
+<line x1="30" y1="1413.0" x2="69.0" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1413.0" x2="126" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1400.0" x2="69.0" y2="1426.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1400.0" x2="87.0" y2="1426.0" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1394.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reset_PB</text>
+<text x="78.0" y="1440.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >reset</text>
+<line x1="126" y1="1413.0" x2="165.0" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="1413.0" x2="222" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="1400.0" x2="165.0" y2="1426.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="1400.0" x2="183.0" y2="1426.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="161.0" y1="1426.0" x2="187.0" y2="1400.0" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="1394.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Conv_Run</text>
+<text x="174.0" y="1440.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >stopped</text>
+<line x1="222" y1="1413.0" x2="874" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="1413.0" x2="909.0" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="1413.0" x2="970" y2="1413.0" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,1400.0 A16,16 0 0,0 915.0,1426.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,1400.0 A16,16 0 0,1 929.0,1426.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="1417.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >U</text>
+<text x="922.0" y="1394.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fault</text>
+<text x="922.0" y="1440.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTU</text>
+<line x1="874" y1="1475.0" x2="909.0" y2="1475.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="1475.0" x2="970" y2="1475.0" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,1462.0 A16,16 0 0,0 915.0,1488.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,1462.0 A16,16 0 0,1 929.0,1488.0" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="1479.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >U</text>
+<text x="922.0" y="1456.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reject_Fire</text>
+<text x="922.0" y="1502.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTU</text>
+<line x1="874" y1="1413.0" x2="874" y2="1475.0" stroke="#1b2733" stroke-width="1.6"/>
+</svg>

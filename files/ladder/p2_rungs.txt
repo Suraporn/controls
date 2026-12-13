@@ -1,0 +1,40 @@
+// Duplex pump station with run-hour lead selection
+// Allen-Bradley Studio 5000 neutral rung text (paste into a rung in ASCII edit mode)
+// Rung 0: Scale the 4-20 mA level transmitter to 0-100 %
+SCP(LT_mA,4,20,0,100,Level);
+// Rung 1: Signal below 3.8 mA for 2 s = broken wire or failed transmitter
+LES(LT_mA,3.8)TON(LT_Bad_Tmr,2000,0);
+// Rung 2: Transmitter fault alarm (stops automatic pumping)
+XIC(LT_Bad_Tmr.DN)OTE(LT_Fault);
+// Rung 3: Lead pump: start at 60 %, run until 20 % (hysteresis)
+[GEQ(Level,60),XIC(Lead_Demand)]GRT(Level,20)XIO(LT_Fault)OTE(Lead_Demand);
+// Rung 4: Lag pump assists: start at 80 %, run until 20 %
+[GEQ(Level,80),XIC(Lag_Demand)]GRT(Level,20)XIO(LT_Fault)OTE(Lag_Demand);
+// Rung 5: Pick the lead only when both pumps are stopped: the pump with fewer run-hours leads
+XIO(P1_Cmd)XIO(P2_Cmd)GRT(P1_Hrs.ACC,P2_Hrs.ACC)OTL(Lead_Is_P2);
+// Rung 6
+XIO(P1_Cmd)XIO(P2_Cmd)LEQ(P1_Hrs.ACC,P2_Hrs.ACC)OTU(Lead_Is_P2);
+// Rung 7: Pump 1 runs as lead, as lag, or as standby when pump 2 has failed
+[XIO(Lead_Is_P2)XIC(Lead_Demand),XIC(Lead_Is_P2)XIC(Lag_Demand),XIC(P2_Fault)XIC(Lead_Demand)]XIC(P1_Auto)XIO(P1_Fault)OTE(P1_Cmd);
+// Rung 8: Pump 2: mirror of pump 1
+[XIC(Lead_Is_P2)XIC(Lead_Demand),XIO(Lead_Is_P2)XIC(Lag_Demand),XIC(P1_Fault)XIC(Lead_Demand)]XIC(P2_Auto)XIO(P2_Fault)OTE(P2_Cmd);
+// Rung 9: Run-hours (RTO keeps time between runs; preset = 100 h service interval)
+XIC(P1_Run_FB)RTO(P1_Hrs,360000000,0);
+// Rung 10
+XIC(P2_Run_FB)RTO(P2_Hrs,360000000,0);
+// Rung 11: Run feedback check: commanded but not running for 5 s
+XIC(P1_Cmd)XIO(P1_Run_FB)TON(P1_FB_Tmr,5000,0);
+// Rung 12
+XIC(P1_FB_Tmr.DN)OTL(P1_Fault);
+// Rung 13
+XIC(P2_Cmd)XIO(P2_Run_FB)TON(P2_FB_Tmr,5000,0);
+// Rung 14
+XIC(P2_FB_Tmr.DN)OTL(P2_Fault);
+// Rung 15: Operator reset after the pump is checked
+XIC(Fault_Reset)[OTU(P1_Fault),OTU(P2_Fault)];
+// Rung 16: High-high level alarm with a 5 s delay (filters waves)
+GEQ(Level,90)TON(HH_Tmr,5000,0);
+// Rung 17
+XIC(HH_Tmr.DN)OTL(HH_Alarm);
+// Rung 18: Alarm clears only below 85 % (deadband)
+XIC(Alarm_Ack)LES(Level,85)OTU(HH_Alarm);

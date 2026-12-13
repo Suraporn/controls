@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1450.0" width="1000" height="1450.0">
+<rect width="1000" height="1450.0" fill="white"/>
+<line x1="30" y1="18" x2="30" y2="1438.0" stroke="#1f5f8b" stroke-width="3"/>
+<line x1="970" y1="18" x2="970" y2="1438.0" stroke="#1f5f8b" stroke-width="3"/>
+<text x="6" y="78" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >0</text>
+<text x="34" y="40" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Start request from the local button (Hand) or the sequence (Auto)</text>
+<line x1="30" y1="74" x2="38" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="38" y1="74" x2="77.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="74" x2="134" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="61" x2="77.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="61" x2="95.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >HOA_Hand</text>
+<text x="86.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >Hand</text>
+<line x1="134" y1="74" x2="173.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="74" x2="230" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="173.0" y1="61" x2="173.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="61" x2="191.0" y2="87" stroke="#1b2733" stroke-width="1.6"/>
+<text x="182.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Hand_Start_PB</text>
+<text x="182.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >local start</text>
+<line x1="38" y1="136" x2="77.0" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="136" x2="134" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="123" x2="77.0" y2="149" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="123" x2="95.0" y2="149" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="117" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >HOA_Auto</text>
+<text x="86.0" y="163" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >Auto</text>
+<line x1="134" y1="136" x2="173.0" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="136" x2="230" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="173.0" y1="123" x2="173.0" y2="149" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="123" x2="191.0" y2="149" stroke="#1b2733" stroke-width="1.6"/>
+<text x="182.0" y="117" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Auto_Run_Req</text>
+<text x="182.0" y="163" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >sequence request</text>
+<line x1="38" y1="74" x2="38" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="230" y1="74" x2="230" y2="136" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="230" y1="74" x2="238" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="238" y1="74" x2="874" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="74" x2="909.0" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="74" x2="970" y2="74" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,61 A16,16 0 0,0 915.0,87" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,61 A16,16 0 0,1 929.0,87" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="55" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Start_Req</text>
+<text x="922.0" y="101" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="232" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >1</text>
+<text x="34" y="194" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Conditions needed only to START the motor (permissives)</text>
+<line x1="30" y1="228" x2="69.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="228" x2="126" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="215" x2="69.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="215" x2="87.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Start_Req</text>
+<text x="78.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >start request</text>
+<line x1="126" y1="228" x2="165.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="228" x2="222" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="215" x2="165.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="215" x2="183.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Permissive_OK</text>
+<text x="174.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >permissive</text>
+<line x1="222" y1="228" x2="261.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="279.0" y1="228" x2="318" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="261.0" y1="215" x2="261.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="279.0" y1="215" x2="279.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="257.0" y1="241" x2="283.0" y2="215" stroke="#1b2733" stroke-width="1.6"/>
+<text x="270.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Restart_Inhibit</text>
+<text x="270.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >not inhibited</text>
+<line x1="318" y1="228" x2="357.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="375.0" y1="228" x2="414" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="357.0" y1="215" x2="357.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="375.0" y1="215" x2="375.0" y2="241" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="353.0" y1="241" x2="379.0" y2="215" stroke="#1b2733" stroke-width="1.6"/>
+<text x="366.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Starts_Count.DN</text>
+<text x="366.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >start limit OK</text>
+<line x1="414" y1="228" x2="874" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="228" x2="909.0" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="228" x2="970" y2="228" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,215 A16,16 0 0,0 915.0,241" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,215 A16,16 0 0,1 929.0,241" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="209" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Start_OK</text>
+<text x="922.0" y="255" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="324" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >2</text>
+<text x="34" y="286" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Run with seal-in: interlocks, overload and faults also STOP a running motor; a lost permissive does not</text>
+<line x1="30" y1="320" x2="38" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="38" y1="320" x2="77.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="320" x2="134" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="307" x2="77.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="307" x2="95.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Start_OK</text>
+<text x="86.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >start allowed</text>
+<line x1="38" y1="382" x2="77.0" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="382" x2="134" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="369" x2="77.0" y2="395" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="369" x2="95.0" y2="395" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="363" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="86.0" y="409" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >seal-in</text>
+<line x1="38" y1="320" x2="38" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="134" y1="320" x2="134" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="134" y1="320" x2="142" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="142" y1="320" x2="150" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="150" y1="320" x2="189.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="207.0" y1="320" x2="246" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="189.0" y1="307" x2="189.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="207.0" y1="307" x2="207.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="198.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >HOA_Hand</text>
+<text x="198.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >Hand</text>
+<line x1="246" y1="320" x2="342" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="150" y1="382" x2="189.0" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="207.0" y1="382" x2="246" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="189.0" y1="369" x2="189.0" y2="395" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="207.0" y1="369" x2="207.0" y2="395" stroke="#1b2733" stroke-width="1.6"/>
+<text x="198.0" y="363" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >HOA_Auto</text>
+<text x="198.0" y="409" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >Auto</text>
+<line x1="246" y1="382" x2="285.0" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="303.0" y1="382" x2="342" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="285.0" y1="369" x2="285.0" y2="395" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="303.0" y1="369" x2="303.0" y2="395" stroke="#1b2733" stroke-width="1.6"/>
+<text x="294.0" y="363" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Auto_Run_Req</text>
+<text x="294.0" y="409" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >still requested</text>
+<line x1="150" y1="320" x2="150" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="342" y1="320" x2="342" y2="382" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="342" y1="320" x2="350" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="350" y1="320" x2="389.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="407.0" y1="320" x2="446" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="389.0" y1="307" x2="389.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="407.0" y1="307" x2="407.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="398.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Stop_PB</text>
+<text x="398.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >stop (NC)</text>
+<line x1="446" y1="320" x2="485.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="503.0" y1="320" x2="542" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="485.0" y1="307" x2="485.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="503.0" y1="307" x2="503.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="494.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Interlock_OK</text>
+<text x="494.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >interlock</text>
+<line x1="542" y1="320" x2="581.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="599.0" y1="320" x2="638" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="581.0" y1="307" x2="581.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="599.0" y1="307" x2="599.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<text x="590.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >OL_OK</text>
+<text x="590.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >overload OK</text>
+<line x1="638" y1="320" x2="677.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="695.0" y1="320" x2="734" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="677.0" y1="307" x2="677.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="695.0" y1="307" x2="695.0" y2="333" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="673.0" y1="333" x2="699.0" y2="307" stroke="#1b2733" stroke-width="1.6"/>
+<text x="686.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Fault</text>
+<text x="686.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >no fault</text>
+<line x1="734" y1="320" x2="874" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="320" x2="909.0" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="320" x2="970" y2="320" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,307 A16,16 0 0,0 915.0,333" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,307 A16,16 0 0,1 929.0,333" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="301" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="922.0" y="347" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="478" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >3</text>
+<text x="34" y="440" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Feedback mismatch for 3 s: failed to start, tripped, or running without a command (welded contactor)</text>
+<line x1="30" y1="474" x2="38" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="38" y1="474" x2="77.0" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="474" x2="134" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="461" x2="77.0" y2="487" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="461" x2="95.0" y2="487" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="455" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="86.0" y="501" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >commanded</text>
+<line x1="134" y1="474" x2="173.0" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="474" x2="230" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="173.0" y1="461" x2="173.0" y2="487" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="461" x2="191.0" y2="487" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="169.0" y1="487" x2="195.0" y2="461" stroke="#1b2733" stroke-width="1.6"/>
+<text x="182.0" y="455" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Run_FB</text>
+<text x="182.0" y="501" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >not running</text>
+<line x1="38" y1="536" x2="77.0" y2="536" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="536" x2="134" y2="536" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="77.0" y1="523" x2="77.0" y2="549" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="95.0" y1="523" x2="95.0" y2="549" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="73.0" y1="549" x2="99.0" y2="523" stroke="#1b2733" stroke-width="1.6"/>
+<text x="86.0" y="517" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="86.0" y="563" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >not commanded</text>
+<line x1="134" y1="536" x2="173.0" y2="536" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="536" x2="230" y2="536" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="173.0" y1="523" x2="173.0" y2="549" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="191.0" y1="523" x2="191.0" y2="549" stroke="#1b2733" stroke-width="1.6"/>
+<text x="182.0" y="517" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Run_FB</text>
+<text x="182.0" y="563" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >running</text>
+<line x1="38" y1="474" x2="38" y2="536" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="230" y1="474" x2="230" y2="536" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="230" y1="474" x2="238" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="238" y1="474" x2="850" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="850" y1="474" x2="858" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="474" x2="970" y2="474" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="858" y="460" width="104" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="864" y="475" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >TON</text>
+<text x="864" y="490" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Timer: FB_Tmr</text>
+<text x="864" y="504" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 3000 ms</text>
+<text x="864" y="518" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<text x="6" y="618" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >4</text>
+<line x1="30" y1="614" x2="69.0" y2="614" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="614" x2="126" y2="614" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="601" x2="69.0" y2="627" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="601" x2="87.0" y2="627" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="595" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >FB_Tmr.DN</text>
+<text x="78.0" y="641" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >mismatch</text>
+<line x1="126" y1="614" x2="874" y2="614" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="614" x2="909.0" y2="614" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="614" x2="970" y2="614" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,601 A16,16 0 0,0 915.0,627" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,601 A16,16 0 0,1 929.0,627" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="618" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >L</text>
+<text x="922.0" y="595" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Fault</text>
+<text x="922.0" y="641" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTL</text>
+<text x="6" y="696" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >5</text>
+<line x1="30" y1="692" x2="69.0" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="692" x2="126" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="679" x2="69.0" y2="705" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="679" x2="87.0" y2="705" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="673" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Reset_PB</text>
+<text x="78.0" y="719" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >reset</text>
+<line x1="126" y1="692" x2="165.0" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="692" x2="222" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="679" x2="165.0" y2="705" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="679" x2="183.0" y2="705" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="161.0" y1="705" x2="187.0" y2="679" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="673" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="174.0" y="719" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >not commanded</text>
+<line x1="222" y1="692" x2="261.0" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="279.0" y1="692" x2="318" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="261.0" y1="679" x2="261.0" y2="705" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="279.0" y1="679" x2="279.0" y2="705" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="257.0" y1="705" x2="283.0" y2="679" stroke="#1b2733" stroke-width="1.6"/>
+<text x="270.0" y="673" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >FB_Tmr.DN</text>
+<text x="270.0" y="719" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >mismatch cleared</text>
+<line x1="318" y1="692" x2="874" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="692" x2="909.0" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="692" x2="970" y2="692" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,679 A16,16 0 0,0 915.0,705" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,679 A16,16 0 0,1 929.0,705" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="696" text-anchor="middle" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >U</text>
+<text x="922.0" y="673" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Fault</text>
+<text x="922.0" y="719" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTU</text>
+<text x="6" y="788" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >6</text>
+<text x="34" y="750" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Anti-restart: wait 10 s after a stop (e.g. let a pump spin down)</text>
+<line x1="30" y1="784" x2="69.0" y2="784" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="784" x2="126" y2="784" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="771" x2="69.0" y2="797" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="771" x2="87.0" y2="797" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="765" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="78.0" y="811" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >commanded</text>
+<line x1="126" y1="784" x2="835" y2="784" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="835" y1="784" x2="843" y2="784" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="784" x2="970" y2="784" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="843" y="770" width="119" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="849" y="785" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >TOF</text>
+<text x="849" y="800" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Timer: Restart_Tmr</text>
+<text x="849" y="814" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 10000 ms</text>
+<text x="849" y="828" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<text x="6" y="912.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >7</text>
+<line x1="30" y1="908.5" x2="69.0" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="908.5" x2="126" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="895.5" x2="69.0" y2="921.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="895.5" x2="87.0" y2="921.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="65.0" y1="921.5" x2="91.0" y2="895.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="889.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="78.0" y="935.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >stopped</text>
+<line x1="126" y1="908.5" x2="165.0" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="908.5" x2="222" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="165.0" y1="895.5" x2="165.0" y2="921.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="183.0" y1="895.5" x2="183.0" y2="921.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="174.0" y="889.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Restart_Tmr.DN</text>
+<text x="174.0" y="935.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >within 10 s</text>
+<line x1="222" y1="908.5" x2="874" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="908.5" x2="909.0" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="908.5" x2="970" y2="908.5" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,895.5 A16,16 0 0,0 915.0,921.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,895.5 A16,16 0 0,1 929.0,921.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="889.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Restart_Inhibit</text>
+<text x="922.0" y="935.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >OTE</text>
+<text x="6" y="1004.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >8</text>
+<text x="34" y="966.5" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Count starts; a 7th start within the hour is blocked (motor winding protection)</text>
+<line x1="30" y1="1000.5" x2="69.0" y2="1000.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1000.5" x2="126" y2="1000.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="987.5" x2="69.0" y2="1013.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="987.5" x2="87.0" y2="1013.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="981.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Motor_Cmd</text>
+<text x="78.0" y="1027.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >commanded</text>
+<line x1="126" y1="1000.5" x2="816" y2="1000.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="816" y1="1000.5" x2="824" y2="1000.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="1000.5" x2="970" y2="1000.5" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="824" y="986.5" width="138" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="830" y="1001.5" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >CTU</text>
+<text x="830" y="1016.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Counter: Starts_Count</text>
+<text x="830" y="1030.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 6</text>
+<text x="830" y="1044.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<text x="6" y="1143.0" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >9</text>
+<text x="34" y="1105.0" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >One-hour window: the timer resets itself and clears the count</text>
+<line x1="30" y1="1139.0" x2="69.0" y2="1139.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1139.0" x2="126" y2="1139.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1126.0" x2="69.0" y2="1152.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1126.0" x2="87.0" y2="1152.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="65.0" y1="1152.0" x2="91.0" y2="1126.0" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1120.0" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Starts_Window.DN</text>
+<text x="78.0" y="1166.0" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >self-reset</text>
+<line x1="126" y1="1139.0" x2="822" y2="1139.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="822" y1="1139.0" x2="830" y2="1139.0" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="1139.0" x2="970" y2="1139.0" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="830" y="1125.0" width="132" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="836" y="1140.0" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >TON</text>
+<text x="836" y="1155.0" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Timer: Starts_Window</text>
+<text x="836" y="1169.0" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 3600000 ms</text>
+<text x="836" y="1183.0" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+<text x="6" y="1267.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >10</text>
+<line x1="30" y1="1263.5" x2="69.0" y2="1263.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1263.5" x2="126" y2="1263.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1250.5" x2="69.0" y2="1276.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1250.5" x2="87.0" y2="1276.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1244.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Starts_Window.DN</text>
+<text x="78.0" y="1290.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >hour elapsed</text>
+<line x1="126" y1="1263.5" x2="874" y2="1263.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="874" y1="1263.5" x2="909.0" y2="1263.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="935.0" y1="1263.5" x2="970" y2="1263.5" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M915.0,1250.5 A16,16 0 0,0 915.0,1276.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<path d="M929.0,1250.5 A16,16 0 0,1 929.0,1276.5" fill="none" stroke="#1b2733" stroke-width="1.6"/>
+<text x="922.0" y="1267.5" text-anchor="middle" font-size="9" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >RES</text>
+<text x="922.0" y="1244.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Starts_Count</text>
+<text x="922.0" y="1290.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >RES</text>
+<text x="6" y="1359.5" font-size="10" fill="#888" font-family="DejaVu Sans, Arial" >11</text>
+<text x="34" y="1321.5" font-size="10" font-style="italic" fill="#555" font-family="DejaVu Sans, Arial" >Run-hours for maintenance (500 h)</text>
+<line x1="30" y1="1355.5" x2="69.0" y2="1355.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1355.5" x2="126" y2="1355.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="69.0" y1="1342.5" x2="69.0" y2="1368.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="87.0" y1="1342.5" x2="87.0" y2="1368.5" stroke="#1b2733" stroke-width="1.6"/>
+<text x="78.0" y="1336.5" text-anchor="middle" font-size="11" fill="#0b4f7c" font-family="DejaVu Sans, Arial" >Run_FB</text>
+<text x="78.0" y="1382.5" text-anchor="middle" font-size="9" fill="#666" font-family="DejaVu Sans, Arial" >running</text>
+<line x1="126" y1="1355.5" x2="816" y2="1355.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="816" y1="1355.5" x2="824" y2="1355.5" stroke="#1b2733" stroke-width="1.6"/>
+<line x1="962" y1="1355.5" x2="970" y2="1355.5" stroke="#1b2733" stroke-width="1.6"/>
+<rect x="824" y="1341.5" width="138" height="64" fill="#fff" stroke="#1b2733" stroke-width="1.4"/>
+<text x="830" y="1356.5" font-size="11" font-weight="bold" fill="#1b2733" font-family="DejaVu Sans, Arial" >RTO</text>
+<text x="830" y="1371.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Timer: Run_Hours</text>
+<text x="830" y="1385.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Preset: 1800000000 ms</text>
+<text x="830" y="1399.5" font-size="9.5" fill="#1b2733" font-family="DejaVu Sans, Arial" >Accum: 0</text>
+</svg>

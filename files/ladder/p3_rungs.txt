@@ -1,0 +1,26 @@
+// Conveyor reject tracking with a shift register
+// Allen-Bradley Studio 5000 neutral rung text (paste into a rung in ASCII edit mode)
+// Rung 0: Conveyor with seal-in
+[XIC(Start_PB),XIC(Conv_Run)]XIC(Stop_PB)XIC(Safety_OK)XIO(Reject_Fault)OTE(Conv_Run);
+// Rung 1: Remember a bad part until the next index pulse
+XIC(Inspect_Done)XIC(Vision_Fail)OTL(Bad_Part);
+// Rung 2: One pulse per part pitch (index proximity switch on the conveyor)
+XIC(Conv_Run)XIC(Index_Prox)ONS(Index_ONS)OTE(Shift_Pulse);
+// Rung 3: Shift the tracking register one position; bit 0 = part at the camera
+XIC(Shift_Pulse)BSL(Track[0],Track_Ctl,Bad_Part,16);
+// Rung 4: Clear the inspection bit for the next part
+XIC(Shift_Pulse)OTU(Bad_Part);
+// Rung 5: The gate is 5 pitches after the camera: fire when a bad part arrives there
+XIC(Shift_Pulse)XIC(Track[0].5)[OTL(Reject_Fire),CTU(Reject_Count,999999,0)];
+// Rung 6: Solenoid pulse length 300 ms
+XIC(Reject_Fire)TON(Sol_Tmr,300,0);
+// Rung 7
+XIC(Reject_Fire)XIO(Sol_Tmr.DN)OTE(Reject_Sol);
+// Rung 8: Confirm the part really went into the reject chute
+XIC(Reject_Fire)XIO(Chute_Sensor)TON(Confirm_Tmr,1500,0);
+// Rung 9: Confirmed: reject done
+XIC(Chute_Sensor)OTU(Reject_Fire);
+// Rung 10: Not confirmed in 1.5 s: a bad part may have passed, so stop the line
+XIC(Confirm_Tmr.DN)OTL(Reject_Fault);
+// Rung 11: Reset after the operator checks the line
+XIC(Reset_PB)XIO(Conv_Run)[OTU(Reject_Fault),OTU(Reject_Fire)];

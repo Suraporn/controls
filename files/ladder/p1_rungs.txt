@@ -1,0 +1,38 @@
+// Robot machine-tending cell sequence
+// Allen-Bradley Studio 5000 neutral rung text (paste into a rung in ASCII edit mode)
+// Rung 0: Auto mode with seal-in. Cycle Stop drops Auto_Run but the cell finishes the current part (see rung 8)
+[XIC(Cycle_Start_PB),XIC(Auto_Run)]XIC(Cycle_Stop_PB)XIC(Safety_OK)XIO(Seq_Fault)OTE(Auto_Run);
+// Rung 1: One-scan pulse whenever the step number changes
+NEQ(Step,Step_Last)OTE(Step_Changed);
+// Rung 2: Remember this scan's step (unconditional rung)
+MOV(Step,Step_Last);
+// Rung 3: Step watchdog: restarts in every step; 30 s in one step means something is stuck
+NEQ(Step,0)XIO(Step_Changed)XIO(Seq_Fault)TON(Step_WD,30000,0);
+// Rung 4: Fault: save the stuck step for the HMI, go to fault step 900 and latch the fault (once)
+[XIC(Step_WD.DN),NEQ(Step,0)XIO(Safety_OK)]XIO(Seq_Fault)[MOV(Step,Fault_Step),MOV(900,Step),OTL(Seq_Fault)];
+// Rung 5: Reset only with the robot home and safety OK; sequence restarts from idle
+XIC(Fault_Reset_PB)XIC(Robot_Home)XIC(Safety_OK)[OTU(Seq_Fault),MOV(0,Step)];
+// Rung 6: Count each finished part
+EQU(Step,50)XIC(CNC_Cycle_Done)CTU(Parts_Made,999999,0);
+// Rung 7: Step 50 → 10: next part
+EQU(Step,50)XIC(CNC_Cycle_Done)XIC(Auto_Run)MOV(10,Step);
+// Rung 8: Step 50 → 0: stop at end of cycle
+EQU(Step,50)XIC(CNC_Cycle_Done)XIO(Auto_Run)MOV(0,Step);
+// Rung 9: Step 40 (close door) → 50 (machine cycle)
+EQU(Step,40)XIC(Door_Closed_LS)MOV(50,Step);
+// Rung 10: Step 30 (wait robot clear) → 40
+EQU(Step,30)XIC(Robot_Clear)MOV(40,Step);
+// Rung 11: Step 20 (robot unloads/loads) → 30
+EQU(Step,20)XIC(Robot_Load_Done)MOV(30,Step);
+// Rung 12: Step 10 (open door) → 20
+EQU(Step,10)XIC(Door_Open_LS)MOV(20,Step);
+// Rung 13: Step 0 (idle) → 10 when everything is ready
+EQU(Step,0)XIC(Auto_Run)XIC(Robot_Home)XIC(CNC_Ready)XIC(Infeed_Part)MOV(10,Step);
+// Rung 14: Outputs are driven only by the step number
+EQU(Step,10)OTE(Door_Open_Cmd);
+// Rung 15
+EQU(Step,20)OTE(Robot_Load_Req);
+// Rung 16
+EQU(Step,40)OTE(Door_Close_Cmd);
+// Rung 17
+EQU(Step,50)OTE(CNC_Cycle_Start);

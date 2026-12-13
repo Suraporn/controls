@@ -1,0 +1,26 @@
+// Motor control block: Hand/Off/Auto with protections
+// Allen-Bradley Studio 5000 neutral rung text (paste into a rung in ASCII edit mode)
+// Rung 0: Start request from the local button (Hand) or the sequence (Auto)
+[XIC(HOA_Hand)XIC(Hand_Start_PB),XIC(HOA_Auto)XIC(Auto_Run_Req)]OTE(Start_Req);
+// Rung 1: Conditions needed only to START the motor (permissives)
+XIC(Start_Req)XIC(Permissive_OK)XIO(Restart_Inhibit)XIO(Starts_Count.DN)OTE(Start_OK);
+// Rung 2: Run with seal-in: interlocks, overload and faults also STOP a running motor; a lost permissive does not
+[XIC(Start_OK),XIC(Motor_Cmd)][XIC(HOA_Hand),XIC(HOA_Auto)XIC(Auto_Run_Req)]XIC(Stop_PB)XIC(Interlock_OK)XIC(OL_OK)XIO(Motor_Fault)OTE(Motor_Cmd);
+// Rung 3: Feedback mismatch for 3 s: failed to start, tripped, or running without a command (welded contactor)
+[XIC(Motor_Cmd)XIO(Run_FB),XIO(Motor_Cmd)XIC(Run_FB)]TON(FB_Tmr,3000,0);
+// Rung 4
+XIC(FB_Tmr.DN)OTL(Motor_Fault);
+// Rung 5
+XIC(Reset_PB)XIO(Motor_Cmd)XIO(FB_Tmr.DN)OTU(Motor_Fault);
+// Rung 6: Anti-restart: wait 10 s after a stop (e.g. let a pump spin down)
+XIC(Motor_Cmd)TOF(Restart_Tmr,10000,0);
+// Rung 7
+XIO(Motor_Cmd)XIC(Restart_Tmr.DN)OTE(Restart_Inhibit);
+// Rung 8: Count starts; a 7th start within the hour is blocked (motor winding protection)
+XIC(Motor_Cmd)CTU(Starts_Count,6,0);
+// Rung 9: One-hour window: the timer resets itself and clears the count
+XIO(Starts_Window.DN)TON(Starts_Window,3600000,0);
+// Rung 10
+XIC(Starts_Window.DN)RES(Starts_Count);
+// Rung 11: Run-hours for maintenance (500 h)
+XIC(Run_FB)RTO(Run_Hours,1800000000,0);
